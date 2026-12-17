@@ -12,18 +12,19 @@
 <!--START_SECTION:waka-->
 
 ```bash
-From: 14 November 2026 - To: 14 December 2026
+From: 15 November 2026 - To: 15 December 2026
 
-Total Time: 118 hrs 1 min
+Total Time: 128 hrs 20 mins
 
-Markdown          48 hrs 7 mins         ██████████░░░░░░░░░░░░░░░   39.91 %
-TypeScript        27 hrs 22 mins        █████▓░░░░░░░░░░░░░░░░░░░   22.71 %
-Vue               16 hrs 2 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.31 %
-Text              3 hrs 29 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.90 %
-JavaScript        3 hrs 17 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.72 %
-Other             2 hrs 33 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.12 %
-Python            2 hrs 20 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.94 %
-Swift             1 hr 29 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.24 %
+Markdown          48 hrs 56 mins        █████████▒░░░░░░░░░░░░░░░   37.40 %
+TypeScript        30 hrs 35 mins        ██████░░░░░░░░░░░░░░░░░░░   23.37 %
+Vue               19 hrs 8 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.63 %
+JavaScript        4 hrs 5 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.13 %
+Text              3 hrs 29 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.67 %
+Other             2 hrs 33 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.95 %
+Python            2 hrs 20 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.79 %
+Image (png)       1 hr 56 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.48 %
+Swift             1 hr 30 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.15 %
 ```
 
 <!--END_SECTION:waka-->
